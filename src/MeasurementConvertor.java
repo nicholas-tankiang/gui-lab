@@ -2,7 +2,7 @@
 /* CSCI-185 -- Computer Programming 2
 Fall 2026
 Lab M7 2: Advanced Java GUI Lab
-Student: Hyrum Ayao
+Student: Hyrum Ayao, Jaiden Plaza, Nicholas Tanking
 Professor: Dr. Wenjia Li
 Date: 01 Dec 2026
 Iteration 1.5
