@@ -3,7 +3,6 @@ Fall 2026
 Lab M7 2: Advanced Java GUI Lab
 Student: Hyrum Ayao, Jaiden Plaza, Nicholas Tanking
 Professor: Dr. Wenjia Li
-Date: INSERT DATE
 Iteration 1.2
 
 // 1.6 update note: should we replace message dialogue with error message throws?
